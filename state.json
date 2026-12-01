@@ -791,9 +791,14 @@
   "honors_checked": 1796112056.5655155,
   "draft": {
     "year": 2027,
-    "checked": 1796112056.7115347
+    "checked": 1796112368.5651255
   },
-  "health": {},
+  "health": {
+    "新聞": {
+      "since": 1796112368.1312532,
+      "error": "TimeoutError"
+    }
+  },
   "season": {
     "opened": 2026,
     "playoffs": 2026,
