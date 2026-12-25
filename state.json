@@ -890,7 +890,7 @@
   "honors_checked": 1798168532.002683,
   "draft": {
     "year": 2027,
-    "checked": 1798168532.1883836
+    "checked": 1798168826.9404783
   },
   "health": {},
   "season": {
@@ -1265,7 +1265,6 @@
   ],
   "live_games": 0,
   "scoop_tx": {
-    "SFA|tyler stephenson": 1795576535.2251525,
     "SFA|gary sanchez": 1795650335.465807,
     "SFA|kevin gausman": 1795651258.2089534,
     "SFA|david peterson": 1795652738.7194033,
