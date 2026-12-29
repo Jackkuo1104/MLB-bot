@@ -890,7 +890,7 @@
   "honors_checked": 1798558237.1647112,
   "draft": {
     "year": 2027,
-    "checked": 1798558237.323613
+    "checked": 1798558528.5204892
   },
   "health": {},
   "season": {
@@ -1265,7 +1265,6 @@
   ],
   "live_games": 0,
   "scoop_tx": {
-    "SFA|shota imanaga": 1795966525.1974313,
     "SFA|edmundo sosa": 1795977043.8603966,
     "SFA|luis arraez": 1795990236.4610822,
     "SFA|alec burleson": 1796011247.408461,
