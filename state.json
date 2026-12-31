@@ -890,7 +890,7 @@
   "honors_checked": 1798737630.6976025,
   "draft": {
     "year": 2027,
-    "checked": 1798737630.8811328
+    "checked": 1798737933.4068613
   },
   "health": {},
   "season": {
@@ -1265,7 +1265,6 @@
   ],
   "live_games": 0,
   "scoop_tx": {
-    "SFA|randal grichuk": 1796145641.5405762,
     "SFA|michael soroka": 1796173829.4556139,
     "TR|jarren duran": 1796174130.0844731,
     "SFA|nick pivetta": 1796179830.204952
