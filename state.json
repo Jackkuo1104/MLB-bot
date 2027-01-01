@@ -890,7 +890,7 @@
   "honors_checked": 1798765844.5377352,
   "draft": {
     "year": 2027,
-    "checked": 1798765844.7338166
+    "checked": 1798766131.5515003
   },
   "health": {},
   "season": {
@@ -1265,7 +1265,6 @@
   ],
   "live_games": 0,
   "scoop_tx": {
-    "TR|jarren duran": 1796174130.0844731,
     "SFA|nick pivetta": 1796179830.204952
   }
 }
